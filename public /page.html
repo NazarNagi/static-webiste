@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nazar Nagi - Personal Website</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="/public /uploads/imgs/pic.png" type="image/x-icon">
+    <script>
+        function myFunction(){
+            var x = document.getElementById("cotactme");
+            alert("You can contact with me through me email")
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <div id="nav-left-side-content">
+            <div id="pic-content">
+                <a href="index.html">
+                    <img src="uploads/imgs/pic.png" alt="Logo" />
+                </a>
+            </div>
+        </div>
+
+        <nav id="nav-right-side-content">
+            <ul>
+                <li>
+                    <a href="projects.html">
+                        <img class="nav-cont-logo" src="uploads/imgs/project.png" />
+                        <span>Projects</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="blog.html">
+                        <img class="nav-cont-logo" src="uploads/imgs/blog.png" />
+                        <span>Blog</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="cv.html">
+                        <img class="nav-cont-logo" src="uploads/imgs/cv-logo.png" />
+                        <span>CV</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="certifications.html">
+                        <img class="nav-cont-logo" src="uploads/imgs/certificate.png" />
+                        <span>Certifications</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="github.html">
+                        <img class="nav-cont-logo" src="uploads/imgs/github-big-logo.png" />
+                        <span>GitHub</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="about.html">
+                        <img class="nav-cont-logo" src="uploads/imgs/about.png" />
+                        <span>About</span>
+                    </a>
+                </li>
+                <li>
+                    <a  id="contactme"href="contact.html">
+                        <img class="nav-cont-logo" src="uploads/imgs/contact.png" />
+                        <span>Contact</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="content">
+        <section class="hero-window">
+            <div class="window-header">
+                <span class="dots">● ● ●</span>
+                <span class="window-title">system_intro.exe</span>
+            </div>
+            <div class="hero-flex">
+                <div class="window-body">
+                    <h1>Hello.<br>I'm Nazar.</h1>
+                    <p>Senior computer engineering student at <q>Al-Baha University</q>.</p>
+                    <button onclick="myFunction()" class="retro-btn">Contact Me</button>
+                </div>
+                <div class="hero-image-container">
+                    <img id="intro-pic" src="uploads/imgs/imgae.jpg" alt="Profile Graphic">
+                </div>
+            </div>
+        </section>
+
+        <h2 class="section-label">Projects</h2>
+        <div class="projects-grid">
+            <section class="window-card">
+                <div class="window-header">
+                    <span class="dots">● ●</span>
+                    <span class="window-title">2026-project.exe</span>
+                </div>
+                <div class="window-body">
+                    <div class="placeholder-img">
+                        </div>
+                    <h3>Project Title</h3>
+                    <p>Brief description of your Go backend or Cloud-native work.</p>
+                    <button class="retro-btn-sm">View Project</button>
+                </div>
+            </section>
+
+            <section class="window-card">
+                <div class="window-header">
+                    <span class="dots">● ●</span>
+                    <span class="window-title">2026-api.go</span>
+                </div>
+                <div class="window-body">
+                    <div class="placeholder-img">
+                        </div>
+                    <h3>CLI Tool</h3>
+                    <p>Practice project built with Go syntax and Docker.</p>
+                    <button class="retro-btn-sm">View Project</button>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Nazar Nagi</p>
+    </footer>
+</body>
+</html>
