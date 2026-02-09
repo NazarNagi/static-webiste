@@ -1,128 +1,264 @@
 <!doctype html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nazar Nagi - Personal Website</title>
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="icon" href="/public /uploads/imgs/pic.png" type="image/x-icon">
-    <script>
-        function myFunction(){
-            var x = document.getElementById("cotactme");
-            alert("You can contact with me through me email")
-        }
-    </script>
-</head>
-<body>
-    <header>
-        <div id="nav-left-side-content">
-            <div id="pic-content">
-                <a href="index.html">
-                    <img src="uploads/imgs/pic.png" alt="Logo" />
-                </a>
-            </div>
-        </div>
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+    <title>Personal Website</title>
 
-        <nav id="nav-right-side-content">
-            <ul>
-                <li>
-                    <a href="projects.html">
-                        <img class="nav-cont-logo" src="uploads/imgs/project.png" />
-                        <span>Projects</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="blog.html">
-                        <img class="nav-cont-logo" src="uploads/imgs/blog.png" />
-                        <span>Blog</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="cv.html">
-                        <img class="nav-cont-logo" src="uploads/imgs/cv-logo.png" />
-                        <span>CV</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="certifications.html">
-                        <img class="nav-cont-logo" src="uploads/imgs/certificate.png" />
-                        <span>Certifications</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="github.html">
-                        <img class="nav-cont-logo" src="uploads/imgs/github-big-logo.png" />
-                        <span>GitHub</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="about.html">
-                        <img class="nav-cont-logo" src="uploads/imgs/about.png" />
-                        <span>About</span>
-                    </a>
-                </li>
-                <li>
-                    <a  id="contactme"href="contact.html">
-                        <img class="nav-cont-logo" src="uploads/imgs/contact.png" />
-                        <span>Contact</span>
-                    </a>
-                </li>
-            </ul>
+    <!-- Box Icons-->
+    <!-- Basic Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet" />
+    <!-- Filled Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet" />
+    <!-- Brand Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet" />
+
+    <!-- CSS-->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="logo">
+            <img id="logo-pic" src="uploads/imgs/pic.png" />
+            Portfolio</a>
+        <i class="bx bx-menu" id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">
+                <i class="bx bx-home"></i>
+                Home</a>
+            <a href="#certifications">
+                <i class="bx bx-certification"></i>
+                Certifications</a>
+            <a href="#github">
+                <i class="bxl bx-github"></i>
+                GitHub</a>
+            <a href="#contact">
+                <i class="bx bx-form"></i>
+                Contact</a>
+            <a href="#about">
+                <i class="bx bx-message-circle-question-mark"></i>
+                About</a>
         </nav>
     </header>
 
-    <div id="content">
-        <section class="hero-window">
-            <div class="window-header">
-                <span class="dots">● ● ●</span>
-                <span class="window-title">system_intro.exe</span>
-            </div>
-            <div class="hero-flex">
-                <div class="window-body">
-                    <h1>Hello.<br>I'm Nazar.</h1>
-                    <p>Senior computer engineering student at <q>Al-Baha University</q>.</p>
-                    <button onclick="myFunction()" class="retro-btn">Contact Me</button>
-                </div>
-                <div class="hero-image-container">
-                    <img id="intro-pic" src="uploads/imgs/imgae.jpg" alt="Profile Graphic">
-                </div>
-            </div>
-        </section>
+    <!-- Home section design-->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello there, I'm</h3>
+            <h1>Nazar Nagi</h1>
+            <h3>Im a <span>Computer Engineer</span></h3>
+            <p>
+                Currently Im in my fouth year of university and currently an intern in
+                the Deanship of E-Learning<br />
+                in Al-Baha University.
+            </p>
 
-        <h2 class="section-label">Projects</h2>
-        <div class="projects-grid">
-            <section class="window-card">
-                <div class="window-header">
-                    <span class="dots">● ●</span>
-                    <span class="window-title">2026-project.exe</span>
-                </div>
-                <div class="window-body">
-                    <div class="placeholder-img">
-                        </div>
-                    <h3>Project Title</h3>
-                    <p>Brief description of your Go backend or Cloud-native work.</p>
-                    <button class="retro-btn-sm">View Project</button>
-                </div>
-            </section>
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/nazar-nagi-b19b18255/" target="_blank"><i
+                        class="bxl bx-linkedin"></i></a>
+                <a href="https://github.com/NazarNagi" target="_blank"><i class="bxl bx-github"></i></a>
+                <a href="mailto:nazarzomrawi@outlook.com"><i class="bxl bx-gmail"></i></a>
+                <a href="#youtube"><i class="bxl bx-youtube"></i></a>
+            </div>
 
-            <section class="window-card">
-                <div class="window-header">
-                    <span class="dots">● ●</span>
-                    <span class="window-title">2026-api.go</span>
-                </div>
-                <div class="window-body">
-                    <div class="placeholder-img">
-                        </div>
-                    <h3>CLI Tool</h3>
-                    <p>Practice project built with Go syntax and Docker.</p>
-                    <button class="retro-btn-sm">View Project</button>
-                </div>
-            </section>
+            <a href="uploads/cv/Nazar Nagi Zomrawi Mohammad.docx" class="btn" download>Download CV</a>
         </div>
-    </div>
 
-    <footer>
-        <p>&copy; 2026 Nazar Nagi</p>
-    </footer>
+        <div class="home-img">
+            <img src="uploads/imgs/image.png" alt="profile-image" />
+        </div>
+    </section>
+
+    <!--about section design-->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="uploads/imgs/image.png" alt="" />
+
+            <div class="about-content">
+                <h2 class="heading">About <span>ME</span></h2>
+                <h3>Computer Engineer</h3>
+                <p>
+                    I start my university life after being accepted in the
+                    <strong>Sudan University of Sciencse and Technoology</strong> as an
+                    electronic engineer student<br />and then got accepted in an
+                    scholarship in the Kindom Saudi Arabia specifically in
+                    <strong>Al-Baha University</strong> as a computer engineer and
+                    continue till this day.
+                </p>
+
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!--about secetion design certifications-->
+    <section class="certifications" id="certifications">
+        <h2 class="heading">My <span>Certifications</span></h2>
+
+        <div class="certifications-container">
+            <!-- Certification 1 -->
+            <div class="certification-box">
+                <div class="certification-content">
+                    <h3>
+                        <i class="bx bx-certification"></i>University of Michigan Introduction to Data Science in Python
+                    </h3>
+                    <p>
+                        This course will introduce the learner to the basics of the python
+                        programming environment, including fundamental python programming
+                        techniques such as lambdas, reading and manipulating csv files, and
+                        the numpy library. The course will introduce data manipulation and
+                        cleaning techniques using the popular python pandas data science
+                        library and introduce the abstraction of the Series and DataFrame as
+                        the central data structures for data analysis, along with tutorials
+                        on how to use functions such as groupby, merge, and pivot tables
+                        effectively. By the end of this course, students will be able to
+                        take tabular data, clean it, manipulate it, and run basic
+                        inferential statistical analyses.
+                    </p>
+                    <a href="https://coursera.org/share/0c9f379ecfe867dc7b7600e7a200dd52" target="_blank" class="btn">View Certificate</a>
+                </div>
+                <div class="cert-img">
+                    <img src="uploads/imgs/certs/python-into-d-sceinse.png" alt="Python Data Science Certificate" />
+                </div>
+            </div>
+
+            <!-- Certification 2 -->
+            <div class="certification-box">
+                <div class="certification-content">
+                    <h3>
+                        <i class="bx bx-certification"></i>Python Classes and Inheritance
+                    </h3>
+                    <p>
+                        This course introduces classes, instances, and inheritance. You will
+                        learn how to use classes to represent data in concise and natural
+                        ways. You'll also learn how to override built-in methods and how to
+                        create "inherited" classes that reuse functionality. You'll also
+                        learn about how to design classes. Finally, you will be introduced
+                        to the good programming habit of writing automated tests for their
+                        own code. The course is best-suited for you if you are already
+                        familiar with Python fundamentals, which are covered in the "Python
+                        Basics" and "Python Functions, Files, and Dictionaries" courses.
+                    </p>
+                    <a href="https://coursera.org/share/56e3d7cc6e382ed4f387ca2d17b233a9" target="_blank" class="btn">View Certificate</a>
+                </div>
+                <div class="cert-img">
+                    <img src="uploads/imgs/certs/python-oop.png" alt="Python OOP Certificate" />
+                </div>
+            </div>
+
+            <!--Certification 3-->
+            <div class="certification-box">
+                <div class="certification-content">
+                    <h3>
+                    <i class="bx bx-toilet-roll"></i>Python Functions, Files, and
+                    Dictionaries
+                    </h3>
+
+                <p>
+                    This course introduces the dictionary data structure and
+                    user-defined functions. You’ll learn about local and global
+                    variables, optional and keyword parameter-passing, named functions
+                    and lambda expressions. You’ll also learn about Python’s sorted
+                    function and how to control the order in which it sorts by passing
+                    in another function as an input. For your final project, you’ll read
+                    in simulated social media data from a file, compute sentiment
+                    scores, and write out .csv files. It covers chapters 10-16 of the
+                    textbook “Fundamentals of Python Programming,” which is the
+                    accompanying text (optional and free) for this course. The course is
+                    well-suited for you if you have already taken the "Python Basics"
+                    course and want to gain further fundamental knowledge of the Python
+                    language. Together, both courses are geared towards newcomers to
+                    Python programming, those who need a refresher on Python basics, or
+                    those who may have had some exposure to Python programming but want
+                    a more in-depth exposition and vocabulary for describing and
+                    reasoning about programs. This is a follow-up to the "Python Basics"
+                    course (course 1 of the Python 3 Programming Specialization), and it
+                    is the second of five courses in the specialization.
+                </p>
+                <a href="https://coursera.org/share/c462e05412a169f9ed39d575f19aa452" target="_blank" class="btn">View Certificate</a>
+                </div>
+            
+                <div class="cert-img">
+                    <img src="uploads/imgs/certs/python-files-fun.png" alt="cert" />
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+
+    <!--about secetion design github-->
+    <section class="github" id="github">
+        <h1>GitHub Profile Overview</h1>
+        <!-- This is where the GitHub content will appear -->
+        <div id="overview-container">Loading profile...</div>
+    </section>
+
+    <!--about secetion design contact-->
+    <section class="contact" id="contact">
+        <h2>
+            Get In Touch
+        </h2>
+        <p>
+            You can get touch with me thought emil by filling this form with you personal information and
+            the your message, I will be hounerd to get touch with you very soon.
+        </p>
+        <div class="contact-content">
+
+            <div class="contact-bar">
+                <h3>
+                    Contact Information
+                </h3>
+
+                <p>
+                    This is my personal information 
+                </p>
+                
+                <ul>
+                    <i class="bx bx-phone"></i>
+                    <li>+966 55 624 2696</li>
+                    <li>+966 55 624 2696</li>
+                </ul>
+                
+                <p><i class="bx bx-envelope-alt"></i>
+                nazarzomrawi@outlook.com
+                </p>
+
+                <p>
+                    <i class="bx bx-location"></i>
+                    <address>Al-Baha, Saudi Arabia</address>
+                </p>
+            </div>
+
+            <div class="contact-form">
+                <form action="">
+                    <label for="fname">First name:</label><br>
+                    <input id="fname" type="text" placeholder="First name"><br>
+
+                    <label for="lname">Last name:</label><br>
+                    <input id="lname" type="text" placeholder="Last name"><br>
+                    
+                    <label for="request">Your Request</label><br>
+                    <input id="request" type="text" placeholder="Request"><br>
+                    
+                    <label for="msg"><span>Message</span></label><br>
+                    <input id="msg" type="text" placeholder="Message"><br>
+
+                    <input type="submit" value="Submit">
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+
+    <footer>@Nazar Nagi</footer>
 </body>
+
 </html>
