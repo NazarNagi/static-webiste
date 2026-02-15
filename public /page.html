@@ -195,9 +195,73 @@
 
     <!--about secetion design github-->
     <section class="github" id="github">
-        <h1>GitHub Profile Overview</h1>
-        <!-- This is where the GitHub content will appear -->
-        <div id="overview-container">Loading profile...</div>
+        <h1>GitHub <span>Profile</span> Overview</h1>
+        
+        <div class="github-container">
+            <!-- Profile Header -->
+            <div class="profile-header">
+                <div class="profile-avatar">
+                    <img src="https://avatars.githubusercontent.com/u/106513927" alt="Nazar Nagi" />
+                </div>
+                <div class="profile-info">
+                    <h2 class="profile-name">Nazar Nagi</h2>
+                    <h3 class="profile-username">NazarNagi</h3>
+                    <p class="profile-bio">Computer Engineering Student</p>
+                    
+                    <div class="profile-stats">
+                        <span>👥 <strong>5</strong> followers · <strong>8</strong> following</span>
+                    </div>
+                    
+                    <div class="profile-details">
+                        <p>📍 Al-Baha, Saudi Arabia</p>
+                        <p>🏢 Al-Baha University</p>
+                    </div>
+                    
+                    <a href="https://github.com/NazarNagi" target="_blank" class="github-btn">
+                        View on GitHub
+                    </a>
+                </div>
+            </div>
+
+            <!-- Contribution Graph -->
+            <div class="contribution-box">
+                <h3>📊 Contribution Activity</h3>
+                <div class="contribution-chart">
+                    <img src="https://ghchart.rshah.org/NazarNagi" alt="GitHub Contribution Chart" />
+                </div>
+                <p class="chart-caption">Contribution activity for the past year</p>
+            </div>
+
+            <!-- Repositories Section -->
+            <div class="repositories-section">
+                <h3>📚 Featured Repositories</h3>
+                <div class="repos-grid">
+                    <!-- Repository Card 1 -->
+                    <div class="repo-card">
+                        <h4><a href="https://github.com/NazarNagi/Personal-Website" target="_blank">Personal-Website</a></h4>
+                        <p class="repo-description">My personal portfolio website showcasing projects and skills</p>
+                        <div class="repo-stats">
+                            <span class="repo-language"><span class="lang-dot" style="background: #f1e05a;"></span>JavaScript</span>
+                            <span>⭐ 0</span>
+                            <span>🍴 0</span>
+                        </div>
+                    </div>
+
+                    <!-- Repository Card 2 -->
+                    <div class="repo-card">
+                        <h4><a href="https://github.com/NazarNagi/NazarNagi" target="_blank">NazarNagi</a></h4>
+                        <p class="repo-description">Profile README repository</p>
+                        <div class="repo-stats">
+                            <span>⭐ 0</span>
+                            <span>🍴 0</span>
+                        </div>
+                    </div>
+
+                    <!-- Add more repository cards as needed -->
+                </div>
+                <p class="view-all"><a href="https://github.com/NazarNagi?tab=repositories" target="_blank">View all repositories →</a></p>
+            </div>
+        </div>
     </section>
 
     <!--about secetion design contact-->
@@ -205,7 +269,7 @@
         <h2>
             Get In Touch
         </h2>
-        <p>
+        <p class="bx-contact-p">
             You can get touch with me thought emil by filling this form with you personal information and
             the your message, I will be hounerd to get touch with you very soon.
         </p>
@@ -219,44 +283,72 @@
                 <p>
                     This is my personal information 
                 </p>
-                
-                <ul>
-                    <i class="bx bx-phone"></i>
-                    <li>+966 55 624 2696</li>
-                    <li>+966 55 624 2696</li>
-                </ul>
-                
-                <p><i class="bx bx-envelope-alt"></i>
-                nazarzomrawi@outlook.com
-                </p>
 
-                <p>
+                <div class="cont-phone">
+                    <i class="bx bx-phone"></i>
+                   <ul>
+                        <li>+966 55 624 2696</li>
+                        <li>+966 55 624 2696</li>
+                    </ul> 
+                </div>
+                
+                <div class="cont-email">
+                    <p>
+                        <i class="bx bx-envelope-alt"></i>
+                        nazarzomrawi@outlook.com
+                    </p>
+                </div>
+
+                <div class="cont-location">
                     <i class="bx bx-location"></i>
-                    <address>Al-Baha, Saudi Arabia</address>
-                </p>
+                    <p>
+                        <address>Al-Baha, Saudi Arabia</address>
+                    </p> 
+                </div>
+
+
             </div>
 
             <div class="contact-form">
-                <form action="">
-                    <label for="fname">First name:</label><br>
-                    <input id="fname" type="text" placeholder="First name"><br>
+                <form action="" method="POST">
+                    <div class="form-group">
+                        <label for="fname">First Name</label>
+                        <input id="fname" type="text" name="firstName" placeholder="Enter your first name" required>
+                    </div>
 
-                    <label for="lname">Last name:</label><br>
-                    <input id="lname" type="text" placeholder="Last name"><br>
-                    
-                    <label for="request">Your Request</label><br>
-                    <input id="request" type="text" placeholder="Request"><br>
-                    
-                    <label for="msg"><span>Message</span></label><br>
-                    <input id="msg" type="text" placeholder="Message"><br>
+                    <div class="form-group">
+                        <label for="lname">Last Name</label>
+                        <input id="lname" type="text" name="lastName" placeholder="Enter your last name" required>
+                    </div>
 
-                    <input type="submit" value="Submit">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input id="email" type="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input id="subject" type="text" name="subject" placeholder="What is this about?" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="msg">Message</label>
+                        <textarea id="msg" name="message" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <input type="submit" onclick="window.alert('The message has been sent')" value="Send Message">
                 </form>
             </div>
         </div>
     </section>
 
     <script src="js/script.js"></script>
+
+    <div class="top-btn">
+        <a href="#home">
+            <i class="bx bx-caret-big-up"></i>
+        </a>
+    </div>
 
     <footer>@Nazar Nagi</footer>
 </body>
