@@ -47,18 +47,7 @@
 # Knowledge about this structure
 #Based on what this structure ?
     -Industry-Standard Architecture 
-    -Often used in Node.js/Express or similar env
     -Keep the logic secure & and the code scalable 
-
-#Why its work ? 
-    -Security:
-        The logic credintial (src and .env) are seperated from the pbulic that the browser can see.
-    -Scalability:
-        For futrue features simple just add new controller,model and Router without touch the app.js file
-    -Maintainability:
-        A standard practice on GitHub, making easer to work with team to understand the project.
-
-
 
 # About project:
 ## Why? 
@@ -72,25 +61,6 @@
 1. HTML
 2. CSS
 3. JS
-## Back-end:
-1. JS
-2. PHP: Laravel framework 
-3. SQL: Mysql 
 
-
-
-# Requirement & Planning - The Blueprint:
-    # Scenario:
-        Im building my personal website project, that will save me projects include all the the project details as a
-        project-item in the database .
-        I should be able to add, update and delete  a project. 
-        I should be able to control the visibliltiy of the project to be either draft or publish. 
-        The website can add project from the gitHub repo and the details of the project will be integrated automatically with the repo info.
-        The website should control the visiblility based on the repo visibility state if private save the project as draft until I approve it to be public otherwise the project should be public and get contious updates without touching the site .
-        # Idea: 
-            Can the website be connected with the github repo of the project to
-                - View continous working process in github
-                - Can the website get updates about the project from the updates in github 
-            Can I build the website to add a new project in progress from a new github repo ?
 
 
